@@ -1,0 +1,6 @@
+{
+  "name": "Mini Social Media App",
+  "description": "A feature-rich mini social media app with profiles, posts, comments, likes, and follows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
